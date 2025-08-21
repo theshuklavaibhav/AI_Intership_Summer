@@ -1,8 +1,3 @@
-Engine_Temp,Engine_Press
-0,0.0002
-20,0.0012
-40,0.006
-60,0.03
-80,0.09
-95,0.184
-100,0.27
+version https://git-lfs.github.com/spec/v1
+oid sha256:5d4b61b40772e8137ccae6010ec2e3e454f359014b20be1b0d50e54a6e882878
+size 87
